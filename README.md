@@ -42,7 +42,7 @@ The prototype combines four main components:
 
 ## Project Documentation
 
-The complete academic project report is available here:
+The complete academic project (French version) report is available here:
 
 [📄 View the Smart Parking Project Report](docs/Smart_Parking_Report.pdf)
 
